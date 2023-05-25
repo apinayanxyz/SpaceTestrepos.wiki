@@ -23,3 +23,9 @@ The objective of this game is to survive waves of enemies by shooting at them, s
 15. The fifth round will contain a boss
 16. The boss will have a greater hit box and also have all power ups that the player has
 17. Beating the boss will beat the game
+
+## ScreenShot
+
+Player and Enemies 
+
+![image](https://github.com/apinayanxyz/SpaceTestrepos/assets/103939256/734c123a-1230-43f7-98dd-41d5bb88583e)
