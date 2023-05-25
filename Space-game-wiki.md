@@ -65,3 +65,74 @@ Lose game
 Win screen
 
 ![image](https://github.com/apinayanxyz/SpaceTestrepos/assets/103939256/ceff8373-af7f-43b7-8832-bd111482c6ce)
+
+## Testing
+
+Player movement
+
+| Test No | Proposed Test                      | Data Entered | Expected Result    | Actual Result      | Comments  |
+|:-------:|------------------------------------|--------------|--------------------|--------------------|-----------|
+| 01      | Player movement when in bounds     | W            | Moves up           | Moves up           | Expected  |
+| 02      | Player movement when in bounds     | A            | Moves right        | Moves left         | Expected  |
+| 03      | Player movement when in bounds     | S            | Moves down         | Moves down         | Expected  |
+| 04      | Player movement when in bounds     | D            | Moves right        | Moves right        | Expected  |
+| 05      | Player movement when not in bounds | W            | Doesnt move player | Doesnt move player | Expected  |
+| 06      | Player movement when not in bounds | A            | Doesnt move player | Doesnt move player | Expected  |
+| 07      | Player movement when not in bounds | S            | Doesnt move player | Doesnt move player | Expected  |
+| 08      | Player movement when not in bounds | D            | Doesnt move player | Doesnt move player | Expected  |
+
+Projectiles
+
+| Test No | Proposed Test                | Data Entered | Expected Result               | Actual Result                 | Comments  |
+|:-------:|------------------------------|--------------|-------------------------------|-------------------------------|-----------|
+| 01      | Input when cooldown off      | Space        | Fires                         | Fires                         | Expected  |
+| 02      | Input when cooldown on       | Space        | Doesn't fire                  | Doesn't fire                  | Expected  |
+| 03      | Projectile hits enemy        | null         | Both disappear                | Both disappear                | Expected  |
+| 04      | Double power up obtained     | Space        | Fires 2 next to eachother     | Fires 2 next to eachother     | Expected  |
+| 05      | Triple power up obtained     | Space        | Fires 3 next to eachother     | Fires 3 next to eachother     | Expected  |
+| 06      | Both 04 and 05               | Space        | Fires 5                       | Fires 5                       | Expected  |
+| 07      | Vertical obtained            | Space        | Shoots 2 that move diagonally | Shoots 2 that move diagonally | Expected  |
+| 08      | Enemy Projectile hits player | null         | Player loses life             | Player loses life             | Expected  |
+
+Power ups
+
+| Test No | Proposed Test      | Data Entered       | Expected Result                               | Actual Result                                 | Comments |
+|:-------:|--------------------|--------------------|-----------------------------------------------|-----------------------------------------------|----------|
+| 01      | Power up creation  | Asteroid destroyed | Random power up created at asteroid location  | Random power up created at asteroid location  | Expected |
+| 02      | Power op collected | Collision          | Power up disappears                           | Power up disappears                           | Expected |
+| 03      | Type obtained      | Double             | Double boolean becomes true                   | Double boolean becomes true                   | Expected |
+| 04      | Type obtained      | Triple             | Triple boolean becomes true                   | Triple boolean becomes true                   | Expected |
+| 05      | Type obtained      | Vertical           | Vertical boolean becomes true                 | Vertical boolean becomes true                 | Expected |
+| 06      | Type obtained      | Cooldown reduced   | Cooldown halved                               | Cooldown halved                               | Expected |
+| 07      | Type obtained      | Projectile speed   | Speed doubled                                 | Speed doubled                                 | Expected |
+
+Misc
+
+| Test No | Proposed Test      | Data Entered               | Expected Result       | Actual Result         | Comments |
+|:-------:|--------------------|----------------------------|-----------------------|-----------------------|----------|
+| 01      | Player health is 0 | Health                     | Game ends             | Game ends             | Expected |
+| 02      | Player collision   | Shooting enemy             | Player loses life     | Player loses life     | Expected |
+| 03      | Player collision   | Basic enemy                | Player loses life     | Player loses life     | Expected |
+| 04      | Player collision   | Projectile                 | Player loses life     | Player loses life     | Expected |
+| 05      | Player collision   | Power up                   | Player gains power up | Player gains power up | Expected |
+| 06      | Create wave        | Destroyed enemies != total | Doesnt call method    | Doesnt call method    | Expected |
+| 07      | Create wave        | Destroyed enemies = total  | Creates wave          | Creates wave          | Expected |
+| 08      | Asteroid creation  | Cooldown on                | Doesnt call method    | Doesnt call method    | Expected |
+| 09      | Asteroid creation  | Cooldown off               | Creates asteroid      | Creates asteroid      | Expected |
+
+## Presentation
+
+Presentation of work :
+ https://youtu.be/znGh29HSYwk
+
+* Bugs from presentation fixed
+* Bugs caused from asteroid creation class not being called and removal of enemies not working 
+
+## Evaluation
+
+### Improvements and new features
+1. Add sounds
+2. Use unity
+3. Add score system
+4. Boss
+5. More varied power-ups
